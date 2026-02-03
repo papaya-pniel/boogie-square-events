@@ -1,0 +1,431 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2821E707BCC46CD36114325B /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFCF35CF46EE8ADED0B7F381 /* ContentView.swift */; };
+		4023D368D156AAA47B8F65DF /* Participant.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA18CC41D61FE1351F7E3125 /* Participant.swift */; };
+		46BC8A053BB340BC25C0E983 /* EmailCaptureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D21A7D3EA1A97A709F732028 /* EmailCaptureView.swift */; };
+		5E1CE3BEC57D8835787A5337 /* CameraRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FCA0D8ECF754A9C9E0695C3 /* CameraRecorder.swift */; };
+		7726D209DCA00C3259886F75 /* BoogieSquareEventsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F50B4FA85E72C266260F9159 /* BoogieSquareEventsApp.swift */; };
+		A178E1904EAB3407F845DD2C /* ExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A44C436C195FFDF3F044D2D2 /* ExportService.swift */; };
+		A342F07F3E3B6F5A232F4434 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 9FEB164AB5EFE81E30075E35 /* GoogleService-Info.plist */; };
+		A4DED1EE6A19E4A65FAF3A3D /* AdminView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B9C7D2FA7B4C49174C26007 /* AdminView.swift */; };
+		A5412BBE92B687B87F95F65D /* Clip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4614ED27D3B52F603BF02029 /* Clip.swift */; };
+		A68CBCD76AAD01B10FEFBBD7 /* FirebaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11B3D0BEFC0E40FB20E66D16 /* FirebaseService.swift */; };
+		A805BF47DC89904C784528F7 /* CameraPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 957C0E524FD6CC88B70C05C4 /* CameraPreviewView.swift */; };
+		AEC674652F322A39008E87A2 /* tutorial-group.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = AEC674622F322A39008E87A2 /* tutorial-group.mp4 */; };
+		AEC674662F322A39008E87A2 /* tutorial-on-yersel.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = AEC674632F322A39008E87A2 /* tutorial-on-yersel.mp4 */; };
+		AEC674672F322A39008E87A2 /* tutorial-bride-groom.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = AEC674612F322A39008E87A2 /* tutorial-bride-groom.mp4 */; };
+		AEC674682F322A39008E87A2 /* tutorial-two-of-us.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = AEC674642F322A39008E87A2 /* tutorial-two-of-us.mp4 */; };
+		B8DD3183247A6CC962C61BD1 /* TutorialStepView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 944E39AE554EFE1FCA6882CB /* TutorialStepView.swift */; };
+		BAC1C4F6BAAFC84F477DB857 /* TutorialPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 864AC0ACB5EF03BDAED77F6F /* TutorialPlayer.swift */; };
+		BB82585189D4F7B3E813C84D /* ClipStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 451044426A4D8CA80CF71ECE /* ClipStore.swift */; };
+		CE9F08370E99E39C81BBE616 /* KioskModeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4994D2E2D1B9AC07C68B69C0 /* KioskModeView.swift */; };
+		DD49928C356331EC9EC5569B /* PatternSequencer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA083659B895822C4A02493B /* PatternSequencer.swift */; };
+		E9C61E351B6E9E775C8BC522 /* RenderEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2ACCC6BA7C209BACC9070D5C /* RenderEngine.swift */; };
+		ED0B96AB84CB5373A5D739A1 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F89353BAD89A895F0750E51 /* AppState.swift */; };
+		EDE341458BD0871146F86F69 /* ExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4225EDC3950438388E787A71 /* ExportView.swift */; };
+		F0677958318E73B9B2BAD9B0 /* RecordingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2EAE09E4C3834D7899C7DDC /* RecordingView.swift */; };
+		F15EA03AF99013568C9B8DF2 /* ReviewClipView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4436CBF4DB57EA3D751BA02B /* ReviewClipView.swift */; };
+		F6712582BCFA4A9D0CE462FE /* Session.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEF1B026F3D68746B3D91A5D /* Session.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		11B3D0BEFC0E40FB20E66D16 /* FirebaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirebaseService.swift; sourceTree = "<group>"; };
+		2ACCC6BA7C209BACC9070D5C /* RenderEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenderEngine.swift; sourceTree = "<group>"; };
+		3B9C7D2FA7B4C49174C26007 /* AdminView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminView.swift; sourceTree = "<group>"; };
+		3F89353BAD89A895F0750E51 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		4225EDC3950438388E787A71 /* ExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportView.swift; sourceTree = "<group>"; };
+		4436CBF4DB57EA3D751BA02B /* ReviewClipView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewClipView.swift; sourceTree = "<group>"; };
+		451044426A4D8CA80CF71ECE /* ClipStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipStore.swift; sourceTree = "<group>"; };
+		4614ED27D3B52F603BF02029 /* Clip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Clip.swift; sourceTree = "<group>"; };
+		4994D2E2D1B9AC07C68B69C0 /* KioskModeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KioskModeView.swift; sourceTree = "<group>"; };
+		864AC0ACB5EF03BDAED77F6F /* TutorialPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TutorialPlayer.swift; sourceTree = "<group>"; };
+		8FCA0D8ECF754A9C9E0695C3 /* CameraRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraRecorder.swift; sourceTree = "<group>"; };
+		944E39AE554EFE1FCA6882CB /* TutorialStepView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TutorialStepView.swift; sourceTree = "<group>"; };
+		957C0E524FD6CC88B70C05C4 /* CameraPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPreviewView.swift; sourceTree = "<group>"; };
+		9FEB164AB5EFE81E30075E35 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		A2EAE09E4C3834D7899C7DDC /* RecordingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingView.swift; sourceTree = "<group>"; };
+		A44C436C195FFDF3F044D2D2 /* ExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportService.swift; sourceTree = "<group>"; };
+		AA083659B895822C4A02493B /* PatternSequencer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatternSequencer.swift; sourceTree = "<group>"; };
+		AEC674612F322A39008E87A2 /* tutorial-bride-groom.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = "tutorial-bride-groom.mp4"; sourceTree = "<group>"; };
+		AEC674622F322A39008E87A2 /* tutorial-group.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = "tutorial-group.mp4"; sourceTree = "<group>"; };
+		AEC674632F322A39008E87A2 /* tutorial-on-yersel.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = "tutorial-on-yersel.mp4"; sourceTree = "<group>"; };
+		AEC674642F322A39008E87A2 /* tutorial-two-of-us.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = "tutorial-two-of-us.mp4"; sourceTree = "<group>"; };
+		BB8D2CDC4DFA98E49667F752 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		D21A7D3EA1A97A709F732028 /* EmailCaptureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailCaptureView.swift; sourceTree = "<group>"; };
+		DEF1B026F3D68746B3D91A5D /* Session.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Session.swift; sourceTree = "<group>"; };
+		EACCA3842D569FA5AA046984 /* BoogieSquareEvents.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BoogieSquareEvents.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EFCF35CF46EE8ADED0B7F381 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F50B4FA85E72C266260F9159 /* BoogieSquareEventsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoogieSquareEventsApp.swift; sourceTree = "<group>"; };
+		FA18CC41D61FE1351F7E3125 /* Participant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Participant.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		47A6AA4F9A58AFBE101A4330 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				4614ED27D3B52F603BF02029 /* Clip.swift */,
+				FA18CC41D61FE1351F7E3125 /* Participant.swift */,
+				DEF1B026F3D68746B3D91A5D /* Session.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		6853280F893901AE2B840E15 = {
+			isa = PBXGroup;
+			children = (
+				C783CABFD85E4F9A6722C3D2 /* App */,
+				C9694120FA4A68A1BD7358D7 /* Products */,
+				AEC674612F322A39008E87A2 /* tutorial-bride-groom.mp4 */,
+				AEC674622F322A39008E87A2 /* tutorial-group.mp4 */,
+				AEC674632F322A39008E87A2 /* tutorial-on-yersel.mp4 */,
+				AEC674642F322A39008E87A2 /* tutorial-two-of-us.mp4 */,
+			);
+			sourceTree = "<group>";
+		};
+		C783CABFD85E4F9A6722C3D2 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				3F89353BAD89A895F0750E51 /* AppState.swift */,
+				F50B4FA85E72C266260F9159 /* BoogieSquareEventsApp.swift */,
+				EFCF35CF46EE8ADED0B7F381 /* ContentView.swift */,
+				9FEB164AB5EFE81E30075E35 /* GoogleService-Info.plist */,
+				BB8D2CDC4DFA98E49667F752 /* Info.plist */,
+				47A6AA4F9A58AFBE101A4330 /* Models */,
+				E67F4269A0489D454630C196 /* Services */,
+				D8E48D35981214B360A2F143 /* Utilities */,
+				E6040287F67CD7779968DCDF /* Views */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		C9694120FA4A68A1BD7358D7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EACCA3842D569FA5AA046984 /* BoogieSquareEvents.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D8E48D35981214B360A2F143 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				957C0E524FD6CC88B70C05C4 /* CameraPreviewView.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		E6040287F67CD7779968DCDF /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				3B9C7D2FA7B4C49174C26007 /* AdminView.swift */,
+				D21A7D3EA1A97A709F732028 /* EmailCaptureView.swift */,
+				4225EDC3950438388E787A71 /* ExportView.swift */,
+				4994D2E2D1B9AC07C68B69C0 /* KioskModeView.swift */,
+				A2EAE09E4C3834D7899C7DDC /* RecordingView.swift */,
+				4436CBF4DB57EA3D751BA02B /* ReviewClipView.swift */,
+				944E39AE554EFE1FCA6882CB /* TutorialStepView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		E67F4269A0489D454630C196 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				8FCA0D8ECF754A9C9E0695C3 /* CameraRecorder.swift */,
+				451044426A4D8CA80CF71ECE /* ClipStore.swift */,
+				A44C436C195FFDF3F044D2D2 /* ExportService.swift */,
+				11B3D0BEFC0E40FB20E66D16 /* FirebaseService.swift */,
+				AA083659B895822C4A02493B /* PatternSequencer.swift */,
+				2ACCC6BA7C209BACC9070D5C /* RenderEngine.swift */,
+				864AC0ACB5EF03BDAED77F6F /* TutorialPlayer.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		44FF4519359AC81CFA40597C /* BoogieSquareEvents */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 242AA63C64D413A891EB1697 /* Build configuration list for PBXNativeTarget "BoogieSquareEvents" */;
+			buildPhases = (
+				9C2C46B157E7103D755E6316 /* Sources */,
+				A03CCEB4FDDA13B1670B3F7B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BoogieSquareEvents;
+			packageProductDependencies = (
+			);
+			productName = BoogieSquareEvents;
+			productReference = EACCA3842D569FA5AA046984 /* BoogieSquareEvents.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1814F15DBD9C66BD573C356B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					44FF4519359AC81CFA40597C = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = 6573DC736973293C9DA59F57 /* Build configuration list for PBXProject "BoogieSquareEvents" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 6853280F893901AE2B840E15;
+			minimizedProjectReferenceProxies = 1;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				44FF4519359AC81CFA40597C /* BoogieSquareEvents */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A03CCEB4FDDA13B1670B3F7B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A342F07F3E3B6F5A232F4434 /* GoogleService-Info.plist in Resources */,
+				AEC674652F322A39008E87A2 /* tutorial-group.mp4 in Resources */,
+				AEC674662F322A39008E87A2 /* tutorial-on-yersel.mp4 in Resources */,
+				AEC674672F322A39008E87A2 /* tutorial-bride-groom.mp4 in Resources */,
+				AEC674682F322A39008E87A2 /* tutorial-two-of-us.mp4 in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9C2C46B157E7103D755E6316 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A4DED1EE6A19E4A65FAF3A3D /* AdminView.swift in Sources */,
+				ED0B96AB84CB5373A5D739A1 /* AppState.swift in Sources */,
+				7726D209DCA00C3259886F75 /* BoogieSquareEventsApp.swift in Sources */,
+				A805BF47DC89904C784528F7 /* CameraPreviewView.swift in Sources */,
+				5E1CE3BEC57D8835787A5337 /* CameraRecorder.swift in Sources */,
+				A5412BBE92B687B87F95F65D /* Clip.swift in Sources */,
+				BB82585189D4F7B3E813C84D /* ClipStore.swift in Sources */,
+				2821E707BCC46CD36114325B /* ContentView.swift in Sources */,
+				46BC8A053BB340BC25C0E983 /* EmailCaptureView.swift in Sources */,
+				A178E1904EAB3407F845DD2C /* ExportService.swift in Sources */,
+				EDE341458BD0871146F86F69 /* ExportView.swift in Sources */,
+				A68CBCD76AAD01B10FEFBBD7 /* FirebaseService.swift in Sources */,
+				CE9F08370E99E39C81BBE616 /* KioskModeView.swift in Sources */,
+				4023D368D156AAA47B8F65DF /* Participant.swift in Sources */,
+				DD49928C356331EC9EC5569B /* PatternSequencer.swift in Sources */,
+				F0677958318E73B9B2BAD9B0 /* RecordingView.swift in Sources */,
+				E9C61E351B6E9E775C8BC522 /* RenderEngine.swift in Sources */,
+				F15EA03AF99013568C9B8DF2 /* ReviewClipView.swift in Sources */,
+				F6712582BCFA4A9D0CE462FE /* Session.swift in Sources */,
+				BAC1C4F6BAAFC84F477DB857 /* TutorialPlayer.swift in Sources */,
+				B8DD3183247A6CC962C61BD1 /* TutorialStepView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		243289D40F0115E68D27106E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+		8084F2F1B1B9C180C03F5076 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.boogiesquare;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		83CD5A26B5DEAA16869F324A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+		C4477C25959475E0FFD17E7F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.boogiesquare;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		242AA63C64D413A891EB1697 /* Build configuration list for PBXNativeTarget "BoogieSquareEvents" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				243289D40F0115E68D27106E /* Debug */,
+				83CD5A26B5DEAA16869F324A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6573DC736973293C9DA59F57 /* Build configuration list for PBXProject "BoogieSquareEvents" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8084F2F1B1B9C180C03F5076 /* Debug */,
+				C4477C25959475E0FFD17E7F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1814F15DBD9C66BD573C356B /* Project object */;
+}

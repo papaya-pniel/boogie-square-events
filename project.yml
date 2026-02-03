@@ -1,0 +1,26 @@
+name: BoogieSquareEvents
+options:
+  deploymentTarget:
+    iOS: "17.0"
+  bundleIdPrefix: com.example
+  createIntermediateGroups: true
+settings:
+  base:
+    DEVELOPMENT_TEAM: ""
+    PRODUCT_BUNDLE_IDENTIFIER: com.example.boogiesquare
+targets:
+  BoogieSquareEvents:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: App
+    resources:
+      - path: App/GoogleService-Info.plist
+        optional: true
+      - path: App/Resources
+        optional: true
+    settings:
+      base:
+        INFOPLIST_FILE: App/Info.plist
+        TARGETED_DEVICE_FAMILY: "2"
