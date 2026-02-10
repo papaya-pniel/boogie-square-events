@@ -3,13 +3,14 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 63;
+	objectVersion = 77;
 	objects = {
 
 /* Begin PBXBuildFile section */
 		2821E707BCC46CD36114325B /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFCF35CF46EE8ADED0B7F381 /* ContentView.swift */; };
 		4023D368D156AAA47B8F65DF /* Participant.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA18CC41D61FE1351F7E3125 /* Participant.swift */; };
 		46BC8A053BB340BC25C0E983 /* EmailCaptureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D21A7D3EA1A97A709F732028 /* EmailCaptureView.swift */; };
+		4FBFA6F9FAA143C8D96866B1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 178F603CFB880E4B48FFB272 /* Assets.xcassets */; };
 		5E1CE3BEC57D8835787A5337 /* CameraRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FCA0D8ECF754A9C9E0695C3 /* CameraRecorder.swift */; };
 		7726D209DCA00C3259886F75 /* BoogieSquareEventsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F50B4FA85E72C266260F9159 /* BoogieSquareEventsApp.swift */; };
 		A178E1904EAB3407F845DD2C /* ExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A44C436C195FFDF3F044D2D2 /* ExportService.swift */; };
@@ -18,13 +19,6 @@
 		A5412BBE92B687B87F95F65D /* Clip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4614ED27D3B52F603BF02029 /* Clip.swift */; };
 		A68CBCD76AAD01B10FEFBBD7 /* FirebaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11B3D0BEFC0E40FB20E66D16 /* FirebaseService.swift */; };
 		A805BF47DC89904C784528F7 /* CameraPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 957C0E524FD6CC88B70C05C4 /* CameraPreviewView.swift */; };
-		AE253B642F3642E100AE05FF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AE253B632F3642E100AE05FF /* Assets.xcassets */; };
-		AE77A3702F3BC27500E2DC22 /* tutorial-on-yersel.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = AE77A36F2F3BC27500E2DC22 /* tutorial-on-yersel.mp4 */; };
-		AE77A3722F3BC2F000E2DC22 /* tutorial-two-of-us.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = AE77A3712F3BC2F000E2DC22 /* tutorial-two-of-us.mp4 */; };
-		AE77A3742F3BC30F00E2DC22 /* tutorial-group 2.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = AE77A3732F3BC30F00E2DC22 /* tutorial-group 2.mp4 */; };
-		AE77A3762F3BC3E500E2DC22 /* On-Yerself.png in Resources */ = {isa = PBXBuildFile; fileRef = AE77A3752F3BC3E500E2DC22 /* On-Yerself.png */; };
-		AE77A3782F3BC3F900E2DC22 /* Two-of-Us.png in Resources */ = {isa = PBXBuildFile; fileRef = AE77A3772F3BC3F900E2DC22 /* Two-of-Us.png */; };
-		AE77A37A2F3BC45300E2DC22 /* Group.png in Resources */ = {isa = PBXBuildFile; fileRef = AE77A3792F3BC45300E2DC22 /* Group.png */; };
 		B8DD3183247A6CC962C61BD1 /* TutorialStepView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 944E39AE554EFE1FCA6882CB /* TutorialStepView.swift */; };
 		BAC1C4F6BAAFC84F477DB857 /* TutorialPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 864AC0ACB5EF03BDAED77F6F /* TutorialPlayer.swift */; };
 		BB82585189D4F7B3E813C84D /* ClipStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 451044426A4D8CA80CF71ECE /* ClipStore.swift */; };
@@ -40,6 +34,7 @@
 
 /* Begin PBXFileReference section */
 		11B3D0BEFC0E40FB20E66D16 /* FirebaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirebaseService.swift; sourceTree = "<group>"; };
+		178F603CFB880E4B48FFB272 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		2ACCC6BA7C209BACC9070D5C /* RenderEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenderEngine.swift; sourceTree = "<group>"; };
 		3B9C7D2FA7B4C49174C26007 /* AdminView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminView.swift; sourceTree = "<group>"; };
 		3F89353BAD89A895F0750E51 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
@@ -56,13 +51,6 @@
 		A2EAE09E4C3834D7899C7DDC /* RecordingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingView.swift; sourceTree = "<group>"; };
 		A44C436C195FFDF3F044D2D2 /* ExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportService.swift; sourceTree = "<group>"; };
 		AA083659B895822C4A02493B /* PatternSequencer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatternSequencer.swift; sourceTree = "<group>"; };
-		AE253B632F3642E100AE05FF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		AE77A36F2F3BC27500E2DC22 /* tutorial-on-yersel.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = "tutorial-on-yersel.mp4"; sourceTree = "<group>"; };
-		AE77A3712F3BC2F000E2DC22 /* tutorial-two-of-us.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = "tutorial-two-of-us.mp4"; sourceTree = "<group>"; };
-		AE77A3732F3BC30F00E2DC22 /* tutorial-group 2.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = "tutorial-group 2.mp4"; sourceTree = "<group>"; };
-		AE77A3752F3BC3E500E2DC22 /* On-Yerself.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "On-Yerself.png"; sourceTree = "<group>"; };
-		AE77A3772F3BC3F900E2DC22 /* Two-of-Us.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Two-of-Us.png"; sourceTree = "<group>"; };
-		AE77A3792F3BC45300E2DC22 /* Group.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Group.png; sourceTree = "<group>"; };
 		BB8D2CDC4DFA98E49667F752 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		D21A7D3EA1A97A709F732028 /* EmailCaptureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailCaptureView.swift; sourceTree = "<group>"; };
 		DEF1B026F3D68746B3D91A5D /* Session.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Session.swift; sourceTree = "<group>"; };
@@ -95,6 +83,7 @@
 			isa = PBXGroup;
 			children = (
 				3F89353BAD89A895F0750E51 /* AppState.swift */,
+				178F603CFB880E4B48FFB272 /* Assets.xcassets */,
 				F50B4FA85E72C266260F9159 /* BoogieSquareEventsApp.swift */,
 				EFCF35CF46EE8ADED0B7F381 /* ContentView.swift */,
 				9FEB164AB5EFE81E30075E35 /* GoogleService-Info.plist */,
@@ -103,7 +92,6 @@
 				E67F4269A0489D454630C196 /* Services */,
 				D8E48D35981214B360A2F143 /* Utilities */,
 				E6040287F67CD7779968DCDF /* Views */,
-				AE253B632F3642E100AE05FF /* Assets.xcassets */,
 			);
 			path = App;
 			sourceTree = "<group>";
@@ -111,13 +99,7 @@
 		C9694120FA4A68A1BD7358D7 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				AE77A36F2F3BC27500E2DC22 /* tutorial-on-yersel.mp4 */,
 				EACCA3842D569FA5AA046984 /* BoogieSquareEvents.app */,
-				AE77A3712F3BC2F000E2DC22 /* tutorial-two-of-us.mp4 */,
-				AE77A3732F3BC30F00E2DC22 /* tutorial-group 2.mp4 */,
-				AE77A3752F3BC3E500E2DC22 /* On-Yerself.png */,
-				AE77A3772F3BC3F900E2DC22 /* Two-of-Us.png */,
-				AE77A3792F3BC45300E2DC22 /* Group.png */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -203,6 +185,7 @@
 			);
 			mainGroup = 6853280F893901AE2B840E15;
 			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -216,14 +199,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AE253B642F3642E100AE05FF /* Assets.xcassets in Resources */,
-				AE77A37A2F3BC45300E2DC22 /* Group.png in Resources */,
-				AE77A3782F3BC3F900E2DC22 /* Two-of-Us.png in Resources */,
-				AE77A3702F3BC27500E2DC22 /* tutorial-on-yersel.mp4 in Resources */,
-				AE77A3742F3BC30F00E2DC22 /* tutorial-group 2.mp4 in Resources */,
-				AE77A3762F3BC3E500E2DC22 /* On-Yerself.png in Resources */,
+				4FBFA6F9FAA143C8D96866B1 /* Assets.xcassets in Resources */,
 				A342F07F3E3B6F5A232F4434 /* GoogleService-Info.plist in Resources */,
-				AE77A3722F3BC2F000E2DC22 /* tutorial-two-of-us.mp4 in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

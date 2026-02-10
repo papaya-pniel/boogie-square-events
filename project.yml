@@ -18,9 +18,15 @@ targets:
     resources:
       - path: App/GoogleService-Info.plist
         optional: true
+      - path: App/Assets.xcassets
       - path: App/Resources
         optional: true
       - path: buttons
+      - path: tutorial-bride-groom.mp4
+      - path: tutorial-group.mp4
+      - path: tutorial-group 2.mp4
+      - path: tutorial-on-yersel.mp4
+      - path: tutorial-two-of-us.mp4
     settings:
       base:
         INFOPLIST_FILE: App/Info.plist

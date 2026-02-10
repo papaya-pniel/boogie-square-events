@@ -27,26 +27,47 @@ struct KioskModeView: View {
             Color.black.ignoresSafeArea()
             switch step {
             case .welcome:
-                VStack(spacing: 24) {
-                    Spacer()
-                    Text("Boogie Square")
-                        .font(.largeTitle.bold())
-                        .foregroundColor(.white)
-                    Text("Pick your vibe and record your 4-second moment.")
-                        .font(.title3)
-                        .foregroundColor(.white.opacity(0.8))
-                    HStack(spacing: 24) {
-                        ForEach(options) { option in
-                            HoverImageButton(title: option.title, imageName: option.imageName) {
-                                appState.session.name = option.sessionName
-                                appState.selectedTutorialName = option.tutorialName
-                                step = .tutorial
+                GeometryReader { geo in
+                    let spacing: CGFloat = 24
+                    let horizontalPadding: CGFloat = 48
+                    let maxButtonSize: CGFloat = 260
+                    let availableWidth = geo.size.width - (horizontalPadding * 2) - (spacing * 2)
+                    let buttonSize = min(maxButtonSize, max(200, availableWidth / 3))
+
+                    VStack(spacing: 24) {
+                        Spacer(minLength: 24)
+                        VStack(spacing: 8) {
+                            Text("Boogie Square")
+                                .font(.largeTitle.bold())
+                                .foregroundColor(.white)
+                            Text("Pick a vibe, watch the move, then record your 4-second clip.")
+                                .font(.title3)
+                                .foregroundColor(.white.opacity(0.8))
+                                .multilineTextAlignment(.center)
+                        }
+                        .padding(.bottom, 12)
+
+                        HStack(spacing: spacing) {
+                            ForEach(options) { option in
+                                HoverImageButton(title: option.title,
+                                                 imageName: option.imageName,
+                                                 size: buttonSize) {
+                                    appState.session.name = option.sessionName
+                                    appState.selectedTutorialName = option.tutorialName
+                                    step = .tutorial
+                                }
                             }
                         }
+                        .padding(.horizontal, horizontalPadding)
+
+                        Text("Tap a tile to start")
+                            .font(.headline)
+                            .foregroundColor(.white.opacity(0.7))
+                            .padding(.top, 4)
+                        Spacer(minLength: 24)
                     }
-                    Spacer()
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
                 }
-                .frame(maxWidth: .infinity, maxHeight: .infinity)
             case .tutorial:
                 TutorialStepView(tutorialName: appState.selectedTutorialName) {
                     step = .record
@@ -123,6 +144,7 @@ private struct DanceOption: Identifiable {
 private struct HoverImageButton: View {
     let title: String
     let imageName: String
+    let size: CGFloat
     let action: () -> Void
 
     @State private var isHovering = false
@@ -133,7 +155,7 @@ private struct HoverImageButton: View {
                 loadImage()
                     .resizable()
                     .scaledToFill()
-                    .frame(width: 220, height: 220)
+                    .frame(width: size, height: size)
                     .clipped()
                 LinearGradient(colors: [.clear, .black.opacity(0.7)],
                                startPoint: .center,
