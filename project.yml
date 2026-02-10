@@ -20,6 +20,7 @@ targets:
         optional: true
       - path: App/Resources
         optional: true
+      - path: buttons
     settings:
       base:
         INFOPLIST_FILE: App/Info.plist

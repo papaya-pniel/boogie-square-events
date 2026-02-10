@@ -18,10 +18,13 @@
 		A5412BBE92B687B87F95F65D /* Clip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4614ED27D3B52F603BF02029 /* Clip.swift */; };
 		A68CBCD76AAD01B10FEFBBD7 /* FirebaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11B3D0BEFC0E40FB20E66D16 /* FirebaseService.swift */; };
 		A805BF47DC89904C784528F7 /* CameraPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 957C0E524FD6CC88B70C05C4 /* CameraPreviewView.swift */; };
-		AEC674652F322A39008E87A2 /* tutorial-group.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = AEC674622F322A39008E87A2 /* tutorial-group.mp4 */; };
-		AEC674662F322A39008E87A2 /* tutorial-on-yersel.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = AEC674632F322A39008E87A2 /* tutorial-on-yersel.mp4 */; };
-		AEC674672F322A39008E87A2 /* tutorial-bride-groom.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = AEC674612F322A39008E87A2 /* tutorial-bride-groom.mp4 */; };
-		AEC674682F322A39008E87A2 /* tutorial-two-of-us.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = AEC674642F322A39008E87A2 /* tutorial-two-of-us.mp4 */; };
+		AE253B642F3642E100AE05FF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AE253B632F3642E100AE05FF /* Assets.xcassets */; };
+		AE77A3702F3BC27500E2DC22 /* tutorial-on-yersel.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = AE77A36F2F3BC27500E2DC22 /* tutorial-on-yersel.mp4 */; };
+		AE77A3722F3BC2F000E2DC22 /* tutorial-two-of-us.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = AE77A3712F3BC2F000E2DC22 /* tutorial-two-of-us.mp4 */; };
+		AE77A3742F3BC30F00E2DC22 /* tutorial-group 2.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = AE77A3732F3BC30F00E2DC22 /* tutorial-group 2.mp4 */; };
+		AE77A3762F3BC3E500E2DC22 /* On-Yerself.png in Resources */ = {isa = PBXBuildFile; fileRef = AE77A3752F3BC3E500E2DC22 /* On-Yerself.png */; };
+		AE77A3782F3BC3F900E2DC22 /* Two-of-Us.png in Resources */ = {isa = PBXBuildFile; fileRef = AE77A3772F3BC3F900E2DC22 /* Two-of-Us.png */; };
+		AE77A37A2F3BC45300E2DC22 /* Group.png in Resources */ = {isa = PBXBuildFile; fileRef = AE77A3792F3BC45300E2DC22 /* Group.png */; };
 		B8DD3183247A6CC962C61BD1 /* TutorialStepView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 944E39AE554EFE1FCA6882CB /* TutorialStepView.swift */; };
 		BAC1C4F6BAAFC84F477DB857 /* TutorialPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 864AC0ACB5EF03BDAED77F6F /* TutorialPlayer.swift */; };
 		BB82585189D4F7B3E813C84D /* ClipStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 451044426A4D8CA80CF71ECE /* ClipStore.swift */; };
@@ -53,10 +56,13 @@
 		A2EAE09E4C3834D7899C7DDC /* RecordingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingView.swift; sourceTree = "<group>"; };
 		A44C436C195FFDF3F044D2D2 /* ExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportService.swift; sourceTree = "<group>"; };
 		AA083659B895822C4A02493B /* PatternSequencer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatternSequencer.swift; sourceTree = "<group>"; };
-		AEC674612F322A39008E87A2 /* tutorial-bride-groom.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = "tutorial-bride-groom.mp4"; sourceTree = "<group>"; };
-		AEC674622F322A39008E87A2 /* tutorial-group.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = "tutorial-group.mp4"; sourceTree = "<group>"; };
-		AEC674632F322A39008E87A2 /* tutorial-on-yersel.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = "tutorial-on-yersel.mp4"; sourceTree = "<group>"; };
-		AEC674642F322A39008E87A2 /* tutorial-two-of-us.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = "tutorial-two-of-us.mp4"; sourceTree = "<group>"; };
+		AE253B632F3642E100AE05FF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AE77A36F2F3BC27500E2DC22 /* tutorial-on-yersel.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = "tutorial-on-yersel.mp4"; sourceTree = "<group>"; };
+		AE77A3712F3BC2F000E2DC22 /* tutorial-two-of-us.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = "tutorial-two-of-us.mp4"; sourceTree = "<group>"; };
+		AE77A3732F3BC30F00E2DC22 /* tutorial-group 2.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = "tutorial-group 2.mp4"; sourceTree = "<group>"; };
+		AE77A3752F3BC3E500E2DC22 /* On-Yerself.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "On-Yerself.png"; sourceTree = "<group>"; };
+		AE77A3772F3BC3F900E2DC22 /* Two-of-Us.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Two-of-Us.png"; sourceTree = "<group>"; };
+		AE77A3792F3BC45300E2DC22 /* Group.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Group.png; sourceTree = "<group>"; };
 		BB8D2CDC4DFA98E49667F752 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		D21A7D3EA1A97A709F732028 /* EmailCaptureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailCaptureView.swift; sourceTree = "<group>"; };
 		DEF1B026F3D68746B3D91A5D /* Session.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Session.swift; sourceTree = "<group>"; };
@@ -82,10 +88,6 @@
 			children = (
 				C783CABFD85E4F9A6722C3D2 /* App */,
 				C9694120FA4A68A1BD7358D7 /* Products */,
-				AEC674612F322A39008E87A2 /* tutorial-bride-groom.mp4 */,
-				AEC674622F322A39008E87A2 /* tutorial-group.mp4 */,
-				AEC674632F322A39008E87A2 /* tutorial-on-yersel.mp4 */,
-				AEC674642F322A39008E87A2 /* tutorial-two-of-us.mp4 */,
 			);
 			sourceTree = "<group>";
 		};
@@ -101,6 +103,7 @@
 				E67F4269A0489D454630C196 /* Services */,
 				D8E48D35981214B360A2F143 /* Utilities */,
 				E6040287F67CD7779968DCDF /* Views */,
+				AE253B632F3642E100AE05FF /* Assets.xcassets */,
 			);
 			path = App;
 			sourceTree = "<group>";
@@ -108,7 +111,13 @@
 		C9694120FA4A68A1BD7358D7 /* Products */ = {
 			isa = PBXGroup;
 			children = (
+				AE77A36F2F3BC27500E2DC22 /* tutorial-on-yersel.mp4 */,
 				EACCA3842D569FA5AA046984 /* BoogieSquareEvents.app */,
+				AE77A3712F3BC2F000E2DC22 /* tutorial-two-of-us.mp4 */,
+				AE77A3732F3BC30F00E2DC22 /* tutorial-group 2.mp4 */,
+				AE77A3752F3BC3E500E2DC22 /* On-Yerself.png */,
+				AE77A3772F3BC3F900E2DC22 /* Two-of-Us.png */,
+				AE77A3792F3BC45300E2DC22 /* Group.png */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -207,11 +216,14 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AE253B642F3642E100AE05FF /* Assets.xcassets in Resources */,
+				AE77A37A2F3BC45300E2DC22 /* Group.png in Resources */,
+				AE77A3782F3BC3F900E2DC22 /* Two-of-Us.png in Resources */,
+				AE77A3702F3BC27500E2DC22 /* tutorial-on-yersel.mp4 in Resources */,
+				AE77A3742F3BC30F00E2DC22 /* tutorial-group 2.mp4 in Resources */,
+				AE77A3762F3BC3E500E2DC22 /* On-Yerself.png in Resources */,
 				A342F07F3E3B6F5A232F4434 /* GoogleService-Info.plist in Resources */,
-				AEC674652F322A39008E87A2 /* tutorial-group.mp4 in Resources */,
-				AEC674662F322A39008E87A2 /* tutorial-on-yersel.mp4 in Resources */,
-				AEC674672F322A39008E87A2 /* tutorial-bride-groom.mp4 in Resources */,
-				AEC674682F322A39008E87A2 /* tutorial-two-of-us.mp4 in Resources */,
+				AE77A3722F3BC2F000E2DC22 /* tutorial-two-of-us.mp4 in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

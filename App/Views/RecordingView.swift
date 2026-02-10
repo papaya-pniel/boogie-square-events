@@ -1,3 +1,4 @@
+import Photos
 import SwiftUI
 
 struct RecordingView: View {
@@ -63,6 +64,7 @@ struct RecordingView: View {
         recorder.recordClip(duration: 4.0) { result in
             switch result {
             case .success(let url):
+                saveClipToCameraRoll(url)
                 let clip = Clip(id: UUID(),
                                 fileName: url.lastPathComponent,
                                 createdAt: Date(),
@@ -72,6 +74,28 @@ struct RecordingView: View {
             case .failure(let error):
                 onComplete(.failure(error))
             }
+        }
+    }
+
+    private func saveClipToCameraRoll(_ url: URL) {
+        let saveAction = {
+            PHPhotoLibrary.shared().performChanges({
+                PHAssetChangeRequest.creationRequestForAssetFromVideo(atFileURL: url)
+            })
+        }
+
+        let status = PHPhotoLibrary.authorizationStatus(for: .addOnly)
+        switch status {
+        case .authorized, .limited:
+            saveAction()
+        case .notDetermined:
+            PHPhotoLibrary.requestAuthorization(for: .addOnly) { newStatus in
+                if newStatus == .authorized || newStatus == .limited {
+                    saveAction()
+                }
+            }
+        default:
+            break
         }
     }
 }

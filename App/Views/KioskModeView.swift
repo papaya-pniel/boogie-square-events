@@ -1,10 +1,26 @@
 import AVKit
 import SwiftUI
+import UIKit
 
 struct KioskModeView: View {
     @EnvironmentObject private var appState: AppState
     @State private var step: KioskStep = .welcome
     @State private var latestClip: Clip?
+
+    private let options: [DanceOption] = [
+        DanceOption(title: "On yersel",
+                    imageName: "On-Yerself",
+                    sessionName: "On yersel",
+                    tutorialName: "tutorial-on-yersel"),
+        DanceOption(title: "Just the two of us",
+                    imageName: "Two-of-Us",
+                    sessionName: "Just the two of us",
+                    tutorialName: "tutorial-two-of-us"),
+        DanceOption(title: "Group",
+                    imageName: "Group",
+                    sessionName: "Group",
+                    tutorialName: "tutorial-group")
+    ]
 
     var body: some View {
         ZStack {
@@ -12,36 +28,25 @@ struct KioskModeView: View {
             switch step {
             case .welcome:
                 VStack(spacing: 24) {
+                    Spacer()
                     Text("Boogie Square")
                         .font(.largeTitle.bold())
                         .foregroundColor(.white)
                     Text("Pick your vibe and record your 4-second moment.")
                         .font(.title3)
                         .foregroundColor(.white.opacity(0.8))
-                    VStack(spacing: 12) {
-                        Button("On yersel") {
-                            appState.session.name = "On yersel"
-                            appState.selectedTutorialName = "tutorial-on-yersel"
-                            step = .tutorial
-                        }
-                        Button("Just the two of us") {
-                            appState.session.name = "Just the two of us"
-                            appState.selectedTutorialName = "tutorial-two-of-us"
-                            step = .tutorial
-                        }
-                        Button("Group") {
-                            appState.session.name = "Group"
-                            appState.selectedTutorialName = "tutorial-group"
-                            step = .tutorial
-                        }
-                        Button("Bride and groom") {
-                            appState.session.name = "Bride and groom"
-                            appState.selectedTutorialName = "tutorial-bride-groom"
-                            step = .tutorial
+                    HStack(spacing: 24) {
+                        ForEach(options) { option in
+                            HoverImageButton(title: option.title, imageName: option.imageName) {
+                                appState.session.name = option.sessionName
+                                appState.selectedTutorialName = option.tutorialName
+                                step = .tutorial
+                            }
                         }
                     }
-                    .buttonStyle(.borderedProminent)
+                    Spacer()
                 }
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
             case .tutorial:
                 TutorialStepView(tutorialName: appState.selectedTutorialName) {
                     step = .record
@@ -105,4 +110,66 @@ enum KioskStep {
     case review
     case email
     case thanks
+}
+
+private struct DanceOption: Identifiable {
+    let id = UUID()
+    let title: String
+    let imageName: String
+    let sessionName: String
+    let tutorialName: String
+}
+
+private struct HoverImageButton: View {
+    let title: String
+    let imageName: String
+    let action: () -> Void
+
+    @State private var isHovering = false
+
+    var body: some View {
+        Button(action: action) {
+            ZStack(alignment: .bottom) {
+                loadImage()
+                    .resizable()
+                    .scaledToFill()
+                    .frame(width: 220, height: 220)
+                    .clipped()
+                LinearGradient(colors: [.clear, .black.opacity(0.7)],
+                               startPoint: .center,
+                               endPoint: .bottom)
+                Text(title)
+                    .font(.headline)
+                    .foregroundColor(.white)
+                    .padding(.bottom, 12)
+            }
+            .clipShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
+            .overlay(
+                RoundedRectangle(cornerRadius: 18, style: .continuous)
+                    .stroke(Color.white.opacity(isHovering ? 0.8 : 0.2), lineWidth: 2)
+            )
+            .scaleEffect(isHovering ? 1.05 : 1.0)
+            .shadow(color: .black.opacity(isHovering ? 0.6 : 0.3), radius: 14, x: 0, y: 8)
+            .animation(.easeInOut(duration: 0.15), value: isHovering)
+        }
+        .buttonStyle(.plain)
+        .onHover { hovering in
+            isHovering = hovering
+        }
+    }
+
+    private func loadImage() -> Image {
+        if let uiImage = UIImage(named: imageName) {
+            return Image(uiImage: uiImage)
+        }
+        if let url = Bundle.main.url(forResource: imageName, withExtension: "png", subdirectory: "buttons"),
+           let uiImage = UIImage(contentsOfFile: url.path) {
+            return Image(uiImage: uiImage)
+        }
+        if let url = Bundle.main.url(forResource: imageName, withExtension: "png"),
+           let uiImage = UIImage(contentsOfFile: url.path) {
+            return Image(uiImage: uiImage)
+        }
+        return Image(systemName: "photo")
+    }
 }
